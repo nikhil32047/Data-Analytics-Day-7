@@ -1,0 +1,128 @@
+Applied Statistics, EDA & Visualization Mastery:
+=============================================
+
+📘 Lesson 1: Variance & Standard Deviation:
+=======================================
+🔍 Summary:
+These measure how spread out the data is from the mean.
+
+Variance → average of squared differences
+
+Std. Deviation → square root of variance
+
+🧠 Real-World Example:
+In Flipkart delivery times:
+
+import numpy as np
+np.std([20, 21, 22, 30, 35])  # → tells you consistency
+
+
+📘 Lesson 2: Histogram vs Bar Chart:
+================================
+🔍 Summary:
+Bar Chart → Categorical data
+
+Histogram → Distribution of continuous data
+
+🧠 Real-World Example:
+At Netflix, use a histogram to show movie durations.
+
+
+📘 Lesson 3: Box Plot (Box & Whisker Plot):
+======================================
+🔍 Summary:
+Visualizes distribution, median, and outliers.
+
+🧠 Real-World Example:
+Use a boxplot to analyze monthly salaries in a company.
+
+
+📘 Lesson 4: Skewness and Kurtosis:
+================================
+🔍 Summary:
+Skewness: symmetry of distribution
+
+Kurtosis: height/flatness (tails)
+
+🧠 Real-World Example:
+In Zomato ratings, right skew may suggest many high ratings.
+
+
+📘 Lesson 5: Heatmaps in Python:
+=============================
+🔍 Summary:
+A heatmap visualizes correlation between numeric features using colors.
+
+🧠 Real-World Example:
+In a sales dataset, use a heatmap to show correlations:
+
+import seaborn as sns
+sns.heatmap(df.corr(), annot=True)
+
+
+📘 Lesson 6: Crosstab & Pivot Tables in Pandas:
+===========================================
+🔍 Summary:
+Used to create summary tables with grouped counts or averages.
+
+🧠 Real-World Example:
+Summarize Flipkart orders by product and region:
+
+pd.crosstab(df['region'], df['category'])
+
+
+📘 Lesson 7: Data Normalization (MinMaxScaler):
+============================================
+🔍 Summary:
+Brings all numerical features to the same scale (0 to 1), useful before modeling.
+
+🧠 Real-World Example:
+Normalize sales and quantity before clustering:
+
+from sklearn.preprocessing import MinMaxScaler
+scaler = MinMaxScaler()
+scaled = scaler.fit_transform(df[['sales', 'quantity']])
+
+
+📘 Lesson 8: Handling Duplicates in Pandas:
+=======================================
+🔍 Summary:
+drop_duplicates() — remove repeated rows
+
+duplicated() — check for them
+
+🧠 Real-World Example:
+At BigBasket, remove repeated product listings:
+
+df.drop_duplicates(inplace=True)
+
+
+📘 Lesson 9: Data Binning / Bucketing:
+===================================
+🔍 Summary:
+Groups continuous values into bins — useful for categorization.
+
+🧠 Real-World Example:
+Convert customer ages into age groups:
+
+pd.cut(df['age'], bins=[0, 18, 35, 60, 100], labels=['Teen', 'Adult', 'Mid-age', 'Senior'])
+
+
+📘 Lesson 10: Pairplot in Seaborn:
+===============================
+🔍 Summary:
+Creates a matrix of scatter plots to explore feature relationships.
+
+🧠 Real-World Example:
+Visualize correlation in sales dataset:
+
+sns.pairplot(df[['sales', 'discount', 'quantity']])
+📹 Seaborn Pairplot Tutorial (5 mins)
+📘 Lesson 11: Real-World Case Study – Customer Behavior Analytics
+🔍 Summary:
+Use all your EDA tools (histogram, boxplot, correlation, pairplot, pivot table) to uncover insights from customer data.
+
+🧠 Real-World Example:
+What age group buys the most?
+
+Which region shows seasonal spikes?
